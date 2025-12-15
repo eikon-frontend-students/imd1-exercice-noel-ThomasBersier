@@ -1,0 +1,21 @@
+body {
+  transition: background-color 0.2s;
+  background-color: white;
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: "Arial Black", Arial, sans-serif;
+}
+
+h1 {
+  font-size: 6rem;
+  color: #c82333;
+  cursor: pointer;
+  user-select: none;
+  margin: 0;
+}
+h1#joyeuxNoel:hover {
+  color: whitesmoke;
+}
